@@ -1,0 +1,44 @@
+{
+  "$schema": "engineering-context-schema",
+  "version": "1.0.0",
+  "description": "Master context file for engineering team orchestration",
+  "project": {
+    "name": "",
+    "type": "web-app|mobile-app|api|ml-system",
+    "path": "",
+    "requirements": []
+  },
+  "constraints": {
+    "team_size": 0,
+    "timeline": "",
+    "budget": "",
+    "compliance": []
+  },
+  "preferences": {
+    "tech_stack": {
+      "frontend": "react|nextjs|vue",
+      "backend": "nodejs|python|go",
+      "database": "postgres|mysql|mongodb"
+    },
+    "deployment": "cloud|on-prem|hybrid"
+  },
+  "workflow": {
+    "current_phase": "",
+    "completed_phases": [],
+    "next_phases": []
+  },
+  "agent_outputs": {
+    "architecture": null,
+    "backend": null,
+    "frontend": null,
+    "fullstack": null,
+    "devops": null,
+    "qa": null,
+    "secops": null
+  },
+  "metadata": {
+    "created_at": "",
+    "updated_at": "",
+    "created_by": "engineering-orchestrator"
+  }
+}
